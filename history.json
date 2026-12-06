@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T12:45:37Z",
+ "updated_at": "2026-12-06T12:49:59Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -9,7 +9,7 @@
   "CAMBODIA": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Cambodia')",
   "HOKIDRAW": "pusatinfoyoktogel.com/result (Inertia JSON, hokidraw 00-23, 4-digit balls)"
  },
- "notes": "Single source since 2026-12-06 (user instruction): pusatinfoyoktogel.com/result for HK Lotto, Sydney Lotto, Singapore Pools, Toto Cambodia and Hokidraw. Sydney Lotto and Toto Cambodia histories start fresh on 2026-12-06 (single row each) — the old Sydney Pools (30 rows, newest 2026-12-06 9067) and Cambodia Pools (30 rows, newest 2026-12-06 8256) are DIFFERENT products, archived under archive.SDYPOOL_legacy and archive.CAMBODIA_POOLS_legacy, never mixed in. EXCEPTION: Macau stays on ZynPools because every Toto Macau row on pusatinfoyoktogel is stale (2026-10-02/03). HK Pools is a different product and is not included. Dates are ISO, newest first. Macau sessions are [00:01,13:00,16:00,19:00,22:00,23:00] GMT+8, null = not yet drawn. Hokidraw sessions 00-23 per date, 4-digit results.",
+ "notes": "Single source since 2026-12-06 (user instruction): pusatinfoyoktogel.com/result for HK Lotto, Sydney Lotto, Singapore Pools, Toto Cambodia and Hokidraw. Sydney Lotto was backfilled 2026-12-06 from Woles (74 rows, 2026-09-21 to 2026-12-06; 2026-10-01 missing in source, never invented); Toto Cambodia still starts fresh on 2026-12-06 (single row) — the old Sydney Pools (30 rows, newest 2026-12-06 9067) and Cambodia Pools (30 rows, newest 2026-12-06 8256) are DIFFERENT products, archived under archive.SDYPOOL_legacy and archive.CAMBODIA_POOLS_legacy, never mixed in. EXCEPTION: Macau stays on ZynPools because every Toto Macau row on pusatinfoyoktogel is stale (2026-10-02/03). HK Pools is a different product and is not included. Dates are ISO, newest first. Macau sessions are [00:01,13:00,16:00,19:00,22:00,23:00] GMT+8, null = not yet drawn. Hokidraw sessions 00-23 per date, 4-digit results.",
  "markets": {
   "HKLOTTO": {
    "name": "HK Lotto",
