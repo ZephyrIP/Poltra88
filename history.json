@@ -1,0 +1,1420 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-06T11:11:56Z",
+ "sources": {
+  "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
+  "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
+  "MACAU": "zynpools.com/macau/draw-history/ (6 sessions/day) — EXCEPTION: pusatinfoyoktogel's Toto Macau rows are stale (2026-10-02/03), never use them",
+  "SGP": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Singapore Pools', primary for latest) + 4dlivetoday.com/api/v1/operators/sg (rolling 30-day feed and cross-check)",
+  "CAMBODIA": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Cambodia')",
+  "HOKIDRAW": "pusatinfoyoktogel.com/result (Inertia JSON, hokidraw 00-23, 4-digit balls)"
+ },
+ "notes": "Single source since 2026-12-06 (user instruction): pusatinfoyoktogel.com/result for HK Lotto, Sydney Lotto, Singapore Pools, Toto Cambodia and Hokidraw. Sydney Lotto and Toto Cambodia histories start fresh on 2026-12-06 (single row each) — the old Sydney Pools (30 rows, newest 2026-12-06 9067) and Cambodia Pools (30 rows, newest 2026-12-06 8256) are DIFFERENT products, archived under archive.SDYPOOL_legacy and archive.CAMBODIA_POOLS_legacy, never mixed in. EXCEPTION: Macau stays on ZynPools because every Toto Macau row on pusatinfoyoktogel is stale (2026-10-02/03). HK Pools is a different product and is not included. Dates are ISO, newest first. Macau sessions are [00:01,13:00,16:00,19:00,22:00,23:00] GMT+8, null = not yet drawn. Hokidraw sessions 00-23 per date, 4-digit results. One-time backfill 2026-12-06 from Woles Togel Data Result (wolesinfoterbaru.online getpasaran.php, verified overlap 48/48 Hokidraw sessions + Sydney 2026-12-06, 0 disagreements): Hokidraw 2026-12-03 s04-23, 2026-12-04 all sessions, 2026-12-05 s00-17, Sydney Lotto 2026-12-05=9727. Woles is NOT a cron source.",
+ "markets": {
+  "HKLOTTO": {
+   "name": "HK Lotto",
+   "rows": [
+    {
+     "date": "2026-12-05",
+     "result": "1463",
+     "period": "2163"
+    },
+    {
+     "date": "2026-12-04",
+     "period": "2162",
+     "result": "6407"
+    },
+    {
+     "date": "2026-12-03",
+     "period": "2161",
+     "result": "3846"
+    },
+    {
+     "date": "2026-12-02",
+     "period": "2160",
+     "result": "4575"
+    },
+    {
+     "date": "2026-12-01",
+     "period": "2159",
+     "result": "0482"
+    },
+    {
+     "date": "2026-11-30",
+     "period": "2158",
+     "result": "6802"
+    },
+    {
+     "date": "2026-11-29",
+     "period": "2157",
+     "result": "6198"
+    },
+    {
+     "date": "2026-11-28",
+     "period": "2156",
+     "result": "5924"
+    },
+    {
+     "date": "2026-11-27",
+     "period": "2155",
+     "result": "2736"
+    },
+    {
+     "date": "2026-11-26",
+     "period": "2154",
+     "result": "0152"
+    },
+    {
+     "date": "2026-11-25",
+     "period": "2153",
+     "result": "9579"
+    },
+    {
+     "date": "2026-11-24",
+     "period": "2152",
+     "result": "2881"
+    },
+    {
+     "date": "2026-11-23",
+     "period": "2151",
+     "result": "9105"
+    },
+    {
+     "date": "2026-11-22",
+     "period": "2150",
+     "result": "2617"
+    },
+    {
+     "date": "2026-11-21",
+     "period": "2149",
+     "result": "5709"
+    },
+    {
+     "date": "2026-11-20",
+     "period": "2148",
+     "result": "3241"
+    },
+    {
+     "date": "2026-11-19",
+     "period": "2147",
+     "result": "5858"
+    },
+    {
+     "date": "2026-11-18",
+     "period": "2146",
+     "result": "1602"
+    },
+    {
+     "date": "2026-11-17",
+     "period": "2145",
+     "result": "4371"
+    },
+    {
+     "date": "2026-11-16",
+     "period": "2144",
+     "result": "3323"
+    },
+    {
+     "date": "2026-11-15",
+     "period": "2143",
+     "result": "3795"
+    },
+    {
+     "date": "2026-11-14",
+     "period": "2142",
+     "result": "5944"
+    },
+    {
+     "date": "2026-11-13",
+     "period": "2141",
+     "result": "1480"
+    },
+    {
+     "date": "2026-11-12",
+     "period": "2140",
+     "result": "1859"
+    },
+    {
+     "date": "2026-11-11",
+     "period": "2139",
+     "result": "8080"
+    },
+    {
+     "date": "2026-11-10",
+     "period": "2138",
+     "result": "5462"
+    },
+    {
+     "date": "2026-11-09",
+     "period": "2137",
+     "result": "9491"
+    },
+    {
+     "date": "2026-11-08",
+     "period": "2136",
+     "result": "4469"
+    },
+    {
+     "date": "2026-11-07",
+     "period": "2135",
+     "result": "6163"
+    },
+    {
+     "date": "2026-11-06",
+     "period": "2134",
+     "result": "6985"
+    },
+    {
+     "date": "2026-11-05",
+     "period": "2133",
+     "result": "1188"
+    },
+    {
+     "date": "2026-11-04",
+     "period": "2132",
+     "result": "0652"
+    },
+    {
+     "date": "2026-11-03",
+     "period": "2131",
+     "result": "9125"
+    },
+    {
+     "date": "2026-11-02",
+     "period": "2130",
+     "result": "2683"
+    },
+    {
+     "date": "2026-11-01",
+     "period": "2129",
+     "result": "4414"
+    },
+    {
+     "date": "2026-10-31",
+     "period": "2128",
+     "result": "9725"
+    },
+    {
+     "date": "2026-10-30",
+     "period": "2127",
+     "result": "0413"
+    },
+    {
+     "date": "2026-10-29",
+     "period": "2126",
+     "result": "5895"
+    },
+    {
+     "date": "2026-10-28",
+     "period": "2125",
+     "result": "4526"
+    },
+    {
+     "date": "2026-10-27",
+     "period": "2124",
+     "result": "0809"
+    },
+    {
+     "date": "2026-10-26",
+     "period": "2123",
+     "result": "4916"
+    },
+    {
+     "date": "2026-10-25",
+     "period": "2122",
+     "result": "2256"
+    },
+    {
+     "date": "2026-10-24",
+     "period": "2121",
+     "result": "5422"
+    },
+    {
+     "date": "2026-10-23",
+     "period": "2120",
+     "result": "9998"
+    },
+    {
+     "date": "2026-10-22",
+     "period": "2119",
+     "result": "4572"
+    },
+    {
+     "date": "2026-10-21",
+     "period": "2118",
+     "result": "5621"
+    },
+    {
+     "date": "2026-10-20",
+     "period": "2117",
+     "result": "2194"
+    },
+    {
+     "date": "2026-10-19",
+     "period": "2116",
+     "result": "1820"
+    },
+    {
+     "date": "2026-10-18",
+     "period": "2115",
+     "result": "2143"
+    },
+    {
+     "date": "2026-10-17",
+     "period": "2114",
+     "result": "2381"
+    },
+    {
+     "date": "2026-10-16",
+     "period": "2113",
+     "result": "5572"
+    },
+    {
+     "date": "2026-10-15",
+     "period": "2112",
+     "result": "5577"
+    },
+    {
+     "date": "2026-10-14",
+     "period": "2111",
+     "result": "0944"
+    },
+    {
+     "date": "2026-10-13",
+     "period": "2110",
+     "result": "2871"
+    },
+    {
+     "date": "2026-10-12",
+     "period": "2109",
+     "result": "2349"
+    },
+    {
+     "date": "2026-10-11",
+     "period": "2108",
+     "result": "3280"
+    },
+    {
+     "date": "2026-10-10",
+     "period": "2107",
+     "result": "0971"
+    },
+    {
+     "date": "2026-10-09",
+     "period": "2106",
+     "result": "4650"
+    },
+    {
+     "date": "2026-10-08",
+     "period": "2105",
+     "result": "7071"
+    },
+    {
+     "date": "2026-10-07",
+     "period": "2104",
+     "result": "2431"
+    },
+    {
+     "date": "2026-10-06",
+     "period": "2103",
+     "result": "0498"
+    },
+    {
+     "date": "2026-10-05",
+     "period": "2102",
+     "result": "8012"
+    },
+    {
+     "date": "2026-10-04",
+     "period": "2101",
+     "result": "0416"
+    },
+    {
+     "date": "2026-10-03",
+     "period": "2100",
+     "result": "2510"
+    },
+    {
+     "date": "2026-10-02",
+     "period": "2099",
+     "result": "1561"
+    },
+    {
+     "date": "2026-10-01",
+     "period": "2098",
+     "result": "9736"
+    },
+    {
+     "date": "2026-09-30",
+     "period": "2097",
+     "result": "0566"
+    },
+    {
+     "date": "2026-09-29",
+     "period": "2096",
+     "result": "1320"
+    },
+    {
+     "date": "2026-09-28",
+     "period": "2095",
+     "result": "2049"
+    },
+    {
+     "date": "2026-09-27",
+     "period": "2094",
+     "result": "8506"
+    },
+    {
+     "date": "2026-09-26",
+     "period": "2093",
+     "result": "7023"
+    },
+    {
+     "date": "2026-09-25",
+     "period": "2092",
+     "result": "4470"
+    },
+    {
+     "date": "2026-09-24",
+     "period": "2091",
+     "result": "2103"
+    },
+    {
+     "date": "2026-09-23",
+     "period": "2090",
+     "result": "6452"
+    },
+    {
+     "date": "2026-09-22",
+     "period": "2089",
+     "result": "3517"
+    },
+    {
+     "date": "2026-09-21",
+     "period": "2088",
+     "result": "8458"
+    },
+    {
+     "date": "2026-09-20",
+     "period": "2087",
+     "result": "8191"
+    },
+    {
+     "date": "2026-09-19",
+     "period": "2086",
+     "result": "0855"
+    },
+    {
+     "date": "2026-09-18",
+     "period": "2085",
+     "result": "3941"
+    },
+    {
+     "date": "2026-09-17",
+     "period": "2084",
+     "result": "7717"
+    },
+    {
+     "date": "2026-09-16",
+     "period": "2083",
+     "result": "2746"
+    },
+    {
+     "date": "2026-09-15",
+     "period": "2082",
+     "result": "7624"
+    },
+    {
+     "date": "2026-09-14",
+     "period": "2081",
+     "result": "4775"
+    },
+    {
+     "date": "2026-09-13",
+     "period": "2080",
+     "result": "8556"
+    },
+    {
+     "date": "2026-09-12",
+     "period": "2079",
+     "result": "3081"
+    },
+    {
+     "date": "2026-09-11",
+     "period": "2078",
+     "result": "2211"
+    },
+    {
+     "date": "2026-09-10",
+     "period": "2077",
+     "result": "0502"
+    },
+    {
+     "date": "2026-09-09",
+     "period": "2076",
+     "result": "2602"
+    },
+    {
+     "date": "2026-09-08",
+     "period": "2075",
+     "result": "0935"
+    },
+    {
+     "date": "2026-09-07",
+     "period": "2074",
+     "result": "3007"
+    },
+    {
+     "date": "2026-09-06",
+     "period": "2073",
+     "result": "4533"
+    },
+    {
+     "date": "2026-09-05",
+     "period": "2072",
+     "result": "5561"
+    },
+    {
+     "date": "2026-09-04",
+     "period": "2071",
+     "result": "4566"
+    },
+    {
+     "date": "2026-09-03",
+     "period": "2070",
+     "result": "4824"
+    },
+    {
+     "date": "2026-09-02",
+     "period": "2069",
+     "result": "7209"
+    },
+    {
+     "date": "2026-09-01",
+     "period": "2068",
+     "result": "3965"
+    },
+    {
+     "date": "2026-08-31",
+     "period": "2067",
+     "result": "6458"
+    },
+    {
+     "date": "2026-08-30",
+     "period": "2066",
+     "result": "3108"
+    },
+    {
+     "date": "2026-08-29",
+     "period": "2065",
+     "result": "9293"
+    },
+    {
+     "date": "2026-08-28",
+     "period": "2064",
+     "result": "7379"
+    }
+   ]
+  },
+  "SDYPOOL": {
+   "name": "Sydney Lotto",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "result": "2273"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "9727"
+    }
+   ]
+  },
+  "SGP": {
+   "name": "Singapore Pools",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "result": "0437",
+     "draw_no": "5571"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "5635"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "7612"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "5705"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "6227"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "7981"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "1487"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "8064",
+     "draw_no": "5566"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "5467",
+     "draw_no": "5565"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "2270",
+     "draw_no": "5564"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "9290",
+     "draw_no": "5563"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "7596",
+     "draw_no": "5562"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "6578",
+     "draw_no": "5561"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "7701",
+     "draw_no": "5560"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "0824",
+     "draw_no": "5559"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "6208",
+     "draw_no": "5558"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "6957"
+    },
+    {
+     "date": "2026-11-02",
+     "result": "9706"
+    },
+    {
+     "date": "2026-11-01",
+     "result": "9743"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "4726"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "8280"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "5150"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "4502"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "1221"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "3837"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "2718"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "8455"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "4799"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "1927"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "4094"
+    }
+   ]
+  },
+  "CAMBODIA": {
+   "name": "Toto Cambodia",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "result": "5667"
+    }
+   ]
+  },
+  "MACAU": {
+   "name": "Macau 4D",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "sessions": [
+      "4454",
+      "1894",
+      "8548",
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "sessions": [
+      "4070",
+      "0974",
+      "1466",
+      "9912",
+      "0507",
+      "3694"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "sessions": [
+      "3875",
+      "5693",
+      "9970",
+      "9697",
+      "3594",
+      "6481"
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sessions": [
+      "2307",
+      "3309",
+      "5324",
+      "9230",
+      "5942",
+      "5944"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sessions": [
+      "3657",
+      "4647",
+      "2048",
+      "1202",
+      "4572",
+      "4027"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "sessions": [
+      "2596",
+      "3300",
+      "7117",
+      "4524",
+      "3728",
+      "1422"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "sessions": [
+      "8088",
+      "7495",
+      "5125",
+      "0502",
+      "6438",
+      "4932"
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "sessions": [
+      "2263",
+      "6106",
+      "2320",
+      "3522",
+      "1099",
+      "1251"
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "sessions": [
+      "3008",
+      "1820",
+      "4555",
+      "4712",
+      "5670",
+      "8719"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "sessions": [
+      "3930",
+      "7434",
+      "2614",
+      "8071",
+      "4501",
+      "0378"
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "sessions": [
+      "5243",
+      "8367",
+      "4407",
+      "2766",
+      "0716",
+      "5112"
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "sessions": [
+      "8397",
+      "1811",
+      "7937",
+      "7509",
+      "1828",
+      "4442"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "sessions": [
+      "7989",
+      "1204",
+      "6477",
+      "5144",
+      "9064",
+      "9215"
+     ]
+    },
+    {
+     "date": "2026-11-23",
+     "sessions": [
+      "7529",
+      "0849",
+      "0687",
+      "2233",
+      "5236",
+      "8175"
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "sessions": [
+      "7739",
+      "7402",
+      "0171",
+      "7352",
+      "9408",
+      "7557"
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "sessions": [
+      "5729",
+      "4014",
+      "8107",
+      "9875",
+      "5365",
+      "3886"
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "sessions": [
+      "1150",
+      "3726",
+      "7437",
+      "7958",
+      "6813",
+      "8574"
+     ]
+    },
+    {
+     "date": "2026-11-19",
+     "sessions": [
+      "7554",
+      "1870",
+      "4293",
+      "1115",
+      "1198",
+      "9923"
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "sessions": [
+      "4076",
+      "0752",
+      "2908",
+      "1233",
+      "5365",
+      "4706"
+     ]
+    },
+    {
+     "date": "2026-11-17",
+     "sessions": [
+      "2334",
+      "9399",
+      "3697",
+      "9786",
+      "5834",
+      "0924"
+     ]
+    },
+    {
+     "date": "2026-11-16",
+     "sessions": [
+      "5441",
+      "7448",
+      "5278",
+      "2446",
+      "5055",
+      "7138"
+     ]
+    },
+    {
+     "date": "2026-11-15",
+     "sessions": [
+      "5649",
+      "7699",
+      "9249",
+      "4821",
+      "5446",
+      "0908"
+     ]
+    },
+    {
+     "date": "2026-11-14",
+     "sessions": [
+      "3477",
+      "2099",
+      "3246",
+      "1805",
+      "4368",
+      "4726"
+     ]
+    },
+    {
+     "date": "2026-11-13",
+     "sessions": [
+      "6499",
+      "7844",
+      "2991",
+      "6457",
+      "8408",
+      "1160"
+     ]
+    },
+    {
+     "date": "2026-11-12",
+     "sessions": [
+      "3417",
+      "7884",
+      "9836",
+      "1932",
+      "7998",
+      "5069"
+     ]
+    },
+    {
+     "date": "2026-11-11",
+     "sessions": [
+      "2731",
+      "5077",
+      "4405",
+      "7000",
+      "9741",
+      "2581"
+     ]
+    },
+    {
+     "date": "2026-11-10",
+     "sessions": [
+      "3675",
+      "4392",
+      "4908",
+      "9769",
+      "3838",
+      "4857"
+     ]
+    },
+    {
+     "date": "2026-11-09",
+     "sessions": [
+      "6807",
+      "8502",
+      "4923",
+      "9202",
+      "4450",
+      "7757"
+     ]
+    },
+    {
+     "date": "2026-11-08",
+     "sessions": [
+      "1795",
+      "5716",
+      "8241",
+      "1100",
+      "9154",
+      "6557"
+     ]
+    },
+    {
+     "date": "2026-11-07",
+     "sessions": [
+      "4029",
+      "3849",
+      "2314",
+      "2863",
+      "7409",
+      "6866"
+     ]
+    }
+   ]
+  },
+  "HOKIDRAW": {
+   "name": "Hokidraw",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "sessions": [
+      "6098",
+      "7610",
+      "3734",
+      "4391",
+      "9059",
+      "6714",
+      "9210",
+      "7543",
+      "4601",
+      "3488",
+      "1242",
+      "0926",
+      "5596",
+      "7982",
+      "2584",
+      "6575",
+      "8873",
+      "1698",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "sessions": [
+      "7283",
+      "5442",
+      "3880",
+      "7914",
+      "1971",
+      "9651",
+      "3359",
+      "8969",
+      "2347",
+      "8921",
+      "6346",
+      "4643",
+      "4439",
+      "3029",
+      "2484",
+      "9721",
+      "6047",
+      "9017",
+      "5429",
+      "8252",
+      "2793",
+      "3464",
+      "1705",
+      "4308"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "sessions": [
+      "4841",
+      "1373",
+      "6497",
+      "4014",
+      "9158",
+      "0183",
+      "9340",
+      "2279",
+      "6390",
+      "4514",
+      "1992",
+      "6886",
+      "6231",
+      "1290",
+      "4098",
+      "8551",
+      "1453",
+      "2424",
+      "8404",
+      "6830",
+      "6419",
+      "7391",
+      "3577",
+      "1715"
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "sessions": [
+      "3879",
+      "5671",
+      "1471",
+      "7601",
+      "2497",
+      "7213",
+      "0568",
+      "0568",
+      "9671",
+      "4730",
+      "5698",
+      "5824",
+      "8334",
+      "0177",
+      "2902",
+      "7035",
+      "9652",
+      "8176",
+      "4742",
+      "2703",
+      "5144",
+      "8318",
+      "9614",
+      "0150"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "sessions": [
+      null,
+      null,
+      null,
+      null,
+      "3793",
+      "2065",
+      "4207",
+      "7384",
+      "1751",
+      "9915",
+      "1712",
+      "1458",
+      "9934",
+      "0373",
+      "6638",
+      "9962",
+      "5439",
+      "4058",
+      "8326",
+      "9139",
+      "9034",
+      "6910",
+      "2624",
+      "5820"
+     ]
+    }
+   ]
+  }
+ },
+ "archive": {
+  "SDYPOOL_legacy": {
+   "product": "Sydney Pools",
+   "name": "Sydney Pools (legacy, archived 2026-12-06)",
+   "archived_at": "2026-12-06T11:02:37Z",
+   "reason": "User instruction 2026-12-06: Sydney switches to Sydney Lotto (Sydney Pools is now rare, markets moved to Lotto). Sydney Pools is a DIFFERENT product from Sydney Lotto — its 30 rows must never be mixed into the Lotto history.",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "result": "9067"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "2461"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "6774"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "8701"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "2692"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "8587"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "8127"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "5370"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "6395"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "9765"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "5072"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "9583"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "1079"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "6187"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "5091"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "9007"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "8214"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "7617"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "9761"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "2081"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "8145"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "9432"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "5078"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "7507"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "4008"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "5219"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "3427"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "9403"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "5237"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "9601"
+    }
+   ]
+  },
+  "CAMBODIA_POOLS_legacy": {
+   "product": "Cambodia Pools",
+   "name": "Cambodia Pools (legacy, archived 2026-12-06)",
+   "archived_at": "2026-12-06T11:02:37Z",
+   "reason": "User instruction 2026-12-06: all markets from pusatinfoyoktogel.com/result, which lists 'Toto Cambodia' (a DIFFERENT product from Cambodia Pools). Cambodia Pools rows must never be mixed into the Toto Cambodia history.",
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "result": "8256"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "6757"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "5538"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "2246"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "5542"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "0709"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "3061"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "0287"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "4252"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "1033"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "8634"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "0901"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "6909"
+    },
+    {
+     "date": "2026-11-02",
+     "result": "6742"
+    },
+    {
+     "date": "2026-11-01",
+     "result": "0065"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "7494"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "5670"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "7469"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "4676"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "6082"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "7393"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "1731"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "7669"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "7342"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "5603"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "4134"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "9489"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "6151"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "4737"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "0451"
+    }
+   ]
+  }
+ }
+}
