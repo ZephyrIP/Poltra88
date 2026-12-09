@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-09T16:45:41Z",
+ "updated_at": "2026-12-09T16:49:20Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -35,9 +35,19 @@
   "POIPET12": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Poipet 12')",
   "POIPET15": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Poipet 15')",
   "POIPET22": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Poipet 22')",
-  "TOTOMALI1530": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Mali 1530')"
+  "TOTOMALI1530": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Mali 1530')",
+  "CHELSEA19": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Chelsea 19', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "CHELSEA21": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Chelsea 21', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "HUAHIN2100": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Huahin 2100', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "KINGKONGSORE": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Kingkong 4D Sore', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "NEVADA": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Nevada Lottery', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "POIPET19": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Poipet 19', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "TOTOMALI2030": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Mali 2030', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "TOTOMALI2330": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Toto Mali 2330', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "MAGNUM4D": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Magnum 4d', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check",
+  "PCSO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'pcso', latest only, daily updater) — backfilled 2026-12-09 from Woles (wolesinfoterbaru.online getpasaran.php) after live yoktogel cross-check"
  },
- "notes": "Single source since 2026-12-06 (user instruction): pusatinfoyoktogel.com/result for HK Lotto, Sydney Lotto, Singapore Pools, Toto Cambodia and Hokidraw. Sydney Lotto was backfilled 2026-12-06 from Woles (74 rows, 2026-09-21 to 2026-12-06; 2026-10-01 missing in source, never invented); Toto Cambodia still starts fresh on 2026-12-06 (single row) — the old Sydney Pools (30 rows, newest 2026-12-06 9067) and Cambodia Pools (30 rows, newest 2026-12-06 8256) are DIFFERENT products, archived under archive.SDYPOOL_legacy and archive.CAMBODIA_POOLS_legacy, never mixed in. EXCEPTION: Macau stays on ZynPools because every Toto Macau row on pusatinfoyoktogel is stale (2026-10-02/03). HK Pools is a different product and is not included. Wave 1 2026-12-09: 28 more yoktogel markets backfilled from Woles (70-77 rows each, live cross-checked vs yoktogel latest) and updated daily from yoktogel latest only. Dates are ISO, newest first. Macau sessions are [00:01,13:00,16:00,19:00,22:00,23:00] GMT+8, null = not yet drawn. Hokidraw sessions 00-23 per date, 4-digit results.",
+ "notes": "Single source since 2026-12-06 (user instruction): pusatinfoyoktogel.com/result for HK Lotto, Sydney Lotto, Singapore Pools, Toto Cambodia and Hokidraw. Sydney Lotto was backfilled 2026-12-06 from Woles (74 rows, 2026-09-21 to 2026-12-06; 2026-10-01 missing in source, never invented); Toto Cambodia still starts fresh on 2026-12-06 (single row) — the old Sydney Pools (30 rows, newest 2026-12-06 9067) and Cambodia Pools (30 rows, newest 2026-12-06 8256) are DIFFERENT products, archived under archive.SDYPOOL_legacy and archive.CAMBODIA_POOLS_legacy, never mixed in. EXCEPTION: Macau stays on ZynPools because every Toto Macau row on pusatinfoyoktogel is stale (2026-10-02/03). HK Pools is a different product and is not included. Wave 1 2026-12-09: 28 more yoktogel markets backfilled from Woles (70-77 rows each, live cross-checked vs yoktogel latest) and updated daily from yoktogel latest only. Dates are ISO, newest first. Macau sessions are [00:01,13:00,16:00,19:00,22:00,23:00] GMT+8, null = not yet drawn. Hokidraw sessions 00-23 per date, 4-digit results. Wave 2+3 expansion 2026-12-09: 10 remaining yoktogel markets backfilled from Woles (wolesinfoterbaru.online getpasaran.php), each cross-checked live against pusatinfoyoktogel.com/result latest (mismatch or >1-day stale aborts the market): CHELSEA19 76 rows, CHELSEA21 76 rows, HUAHIN2100 76 rows, KINGKONGSORE 77 rows, NEVADA 76 rows, POIPET19 75 rows, TOTOMALI2030 70 rows, TOTOMALI2330 70 rows, MAGNUM4D 34 rows, PCSO 66 rows. No aborts. Filled slot: Toto Mali 2330 2026-12-08 = 3268 (Woles gap; verified from yoktogel live census 2026-12-09 21:54 WIB — yoktogel latest at the 22:00 check was 2026-12-08 = 3268, since superseded by 2026-12-09 = 0706). Schedules (non-daily): Magnum 4D draws 3x/week (Wed/Sat/Sun, occasional special draw) — gaps are schedule, not missing data; pcso draws Mon–Sat, NO Sundays. Collective Woles gaps 2026-09-24, 2026-10-01, 2026-11-01/02 left empty (never invented).",
  "markets": {
   "HKLOTTO": {
    "name": "HK Lotto",
@@ -10167,6 +10177,2840 @@
     {
      "date": "2026-09-25",
      "result": "5900"
+    }
+   ]
+  },
+  "CHELSEA19": {
+   "name": "Chelsea 19",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "6828"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "5280"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "6392"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "2833"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "7765"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "5612"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "6534"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "4685"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "7783"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "8511"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "1486"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "5464"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "0079"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "0891"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "1613"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "4663"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "1863"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "5448"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "9702"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "4055"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "6609"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "7208"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "7427"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "7199"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "6133"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "8245"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "4065"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "2175"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "1210"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "1581"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "5969"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "4113"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "7818"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "3527"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "6728"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "2275"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "6949"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "1997"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "4064"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "3194"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "4829"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "6096"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "1038"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "9696"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "4801"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "5936"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "8232"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "7957"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "7587"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "1911"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "0182"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "1389"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "3585"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "0675"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "2192"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "9887"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "3540"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "3154"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "6239"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "5758"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "0095"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "5151"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "9660"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "4392"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "4806"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "1292"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "4874"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "1895"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "4952"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "4694"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "4676"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "1858"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "4302"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "0119"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "3732"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "7446"
+    }
+   ]
+  },
+  "CHELSEA21": {
+   "name": "Chelsea 21",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "3707"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "5892"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "7447"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "5462"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "9194"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "2511"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "3693"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "5607"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "3280"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "1692"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "1070"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "6459"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "6623"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "9175"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "3383"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "7249"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "4821"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "1784"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "4165"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "3208"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "2642"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "0173"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "2152"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "0087"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "3862"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "2689"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "3338"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "6182"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "2443"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "4382"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "1314"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "1691"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "3627"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "7361"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "1275"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "2247"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "6331"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "4379"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "7408"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "4024"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "0134"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "7221"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "5489"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "2400"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "4929"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "6763"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "2851"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "4145"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "7731"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "0903"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "2788"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "2750"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "9886"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "2900"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "4418"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "3704"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "5035"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "9429"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "1694"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "8584"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "3497"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "9371"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "1235"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "7270"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "1811"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "7575"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "2378"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "6642"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "8637"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "3409"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "8592"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "1317"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "3621"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "7337"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "0200"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "8469"
+    }
+   ]
+  },
+  "HUAHIN2100": {
+   "name": "Huahin 2100",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "3605"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "3514"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "5813"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "4371"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "0299"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "9165"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "3815"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "1897"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "5301"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "9935"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "2184"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "8000"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "3406"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "4257"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "6727"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "6493"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "8789"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "0135"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "4522"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "9958"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "7993"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "7572"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "3817"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "0481"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "1411"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "9049"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "5056"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "9978"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "0293"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "4212"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "4935"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "9255"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "1877"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "3680"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "1225"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "6269"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "9302"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "0300"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "9170"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "1317"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "7846"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "9010"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "5302"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "7725"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "5918"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "0811"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "9817"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "1512"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "3732"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "7348"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "2254"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "7503"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "1465"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "7014"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "4689"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "0447"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "2342"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "8382"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "1486"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "4232"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "4890"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "7497"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "8784"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "7827"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "3091"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "6492"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "9761"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "9738"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "8459"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "2978"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "7665"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "2219"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "1249"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "1634"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "1980"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "5620"
+    }
+   ]
+  },
+  "KINGKONGSORE": {
+   "name": "Kingkong 4D Sore",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "8951"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "5538"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "2475"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "3267"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "7906"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "5286"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "8341"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "4302"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "7244"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "6814"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "3304"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "4509"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "5084"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "9039"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "1224"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "9522"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "7393"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "8353"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "9983"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "6416"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "6802"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "4641"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "6811"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "8576"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "5195"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "1925"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "2658"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "7420"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "4331"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "4845"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "2196"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "2194"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "0050"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "1570"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "6218"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "7166"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "9044"
+    },
+    {
+     "date": "2026-11-02",
+     "result": "9020"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "3388"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "4057"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "8859"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "7684"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "7596"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "5821"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "0515"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "7728"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "1670"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "2073"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "3781"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "0100"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "0065"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "8320"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "0076"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "6007"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "2861"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "5022"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "0504"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "0912"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "0356"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "7359"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "8933"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "8703"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "7527"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "0370"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "6599"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "7317"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "2941"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "0772"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "9723"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "9460"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "1947"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "1625"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "7018"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "3994"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "7843"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "1700"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "1417"
+    }
+   ]
+  },
+  "NEVADA": {
+   "name": "Nevada Lottery",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "7551"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "5103"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "9663"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "2226"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "0142"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "7366"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "5744"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "8011"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "5574"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "6562"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "9889"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "9828"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "5463"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "2066"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "5502"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "9200"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "7749"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "6483"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "2557"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "2639"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "6864"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "8579"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "5061"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "5364"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "1566"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "0420"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "7184"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "3964"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "0329"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "6332"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "9001"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "2284"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "7888"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "6293"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "6238"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "1925"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "8029"
+    },
+    {
+     "date": "2026-11-01",
+     "result": "0197"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "0197"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "8190"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "8029"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "1633"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "7205"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "6761"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "2921"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "0384"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "5768"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "3164"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "7744"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "8310"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "7504"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "6247"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "3702"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "5549"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "0635"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "6218"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "9312"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "2286"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "4143"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "5013"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "1780"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "6708"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "8508"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "1114"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "5624"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "5473"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "0088"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "2845"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "8995"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "8832"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "7304"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "8849"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "4180"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "0431"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "6836"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "8269"
+    }
+   ]
+  },
+  "POIPET19": {
+   "name": "Poipet 19",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "4693"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "4311"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "7527"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "7815"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "8361"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "8672"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "3821"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "3049"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "3941"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "3560"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "7500"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "9854"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "4689"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "9120"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "0044"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "2120"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "9118"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "5278"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "0633"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "4067"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "9288"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "0202"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "8331"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "4653"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "0208"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "0894"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "4629"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "6224"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "2606"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "3300"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "1512"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "2801"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "1176"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "0395"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "5865"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "5429"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "7461"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "6836"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "2480"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "2975"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "7996"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "5542"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "5025"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "6063"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "1937"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "3083"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "5121"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "9802"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "2772"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "6447"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "1181"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "8543"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "2705"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "7657"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "9392"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "0402"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "3909"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "2490"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "5749"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "2486"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "6055"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "9660"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "3808"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "8544"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "3134"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "4169"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "3131"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "5543"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "9399"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "0971"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "6918"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "2055"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "0027"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "5915"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "1205"
+    }
+   ]
+  },
+  "TOTOMALI2030": {
+   "name": "Toto Mali 2030",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "3751"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "0908"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "5822"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "4173"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "7910"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "9071"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "5183"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "4350"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "8870"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "7740"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "5560"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "9197"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "4495"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "5555"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "0396"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "8647"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "8866"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "9371"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "8588"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "9281"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "6592"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "4657"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "5223"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "9527"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "6931"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "8014"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "8828"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "0257"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "3419"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "9391"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "6853"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "3983"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "5038"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "2993"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "3078"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "5770"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "9418"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "7591"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "1084"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "8957"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "9793"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "7073"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "1441"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "5738"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "7844"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "8450"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "3187"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "5292"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "8039"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "8044"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "6984"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "4991"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "6336"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "7291"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "2422"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "4011"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "5536"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "8672"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "2656"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "1189"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "8281"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "0442"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "4886"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "7626"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "7354"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "0880"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "5284"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "1054"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "1579"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "7905"
+    }
+   ]
+  },
+  "TOTOMALI2330": {
+   "name": "Toto Mali 2330",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "0706"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "3268"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "2686"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "2375"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "3288"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "6828"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "4523"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "3957"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "6184"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "3808"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "5853"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "0979"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "3786"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "3747"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "3343"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "4403"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "8021"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "5274"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "5025"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "4690"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "3923"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "9994"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "2940"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "4823"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "9775"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "4947"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "1860"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "8678"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "1670"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "6972"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "7950"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "6997"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "6131"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "3207"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "8398"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "3674"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "7503"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "2516"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "9544"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "8521"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "2283"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "5941"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "8543"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "9177"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "4090"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "2132"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "1112"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "6617"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "9457"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "9328"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "9045"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "5249"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "2476"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "5826"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "1786"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "0994"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "5079"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "4649"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "1093"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "7026"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "2204"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "6885"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "8078"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "6117"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "3299"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "6186"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "3155"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "2775"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "1763"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "1935"
+    }
+   ]
+  },
+  "MAGNUM4D": {
+   "name": "Magnum 4d",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "3400"
+    },
+    {
+     "date": "2026-12-06",
+     "result": "3663"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "9489"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "2246"
+    },
+    {
+     "date": "2026-11-29",
+     "result": "5856"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "4113"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "8621"
+    },
+    {
+     "date": "2026-11-22",
+     "result": "3661"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "5117"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "0630"
+    },
+    {
+     "date": "2026-11-15",
+     "result": "1678"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "3916"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "6466"
+    },
+    {
+     "date": "2026-11-08",
+     "result": "0037"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "4532"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "1588"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "5240"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "8243"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "2974"
+    },
+    {
+     "date": "2026-10-25",
+     "result": "3719"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "0434"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "8450"
+    },
+    {
+     "date": "2026-10-18",
+     "result": "3196"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "1294"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "3872"
+    },
+    {
+     "date": "2026-10-11",
+     "result": "6319"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "5471"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "5087"
+    },
+    {
+     "date": "2026-10-04",
+     "result": "1614"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "5313"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "6859"
+    },
+    {
+     "date": "2026-09-27",
+     "result": "1063"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "7391"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "4069"
+    }
+   ]
+  },
+  "PCSO": {
+   "name": "pcso",
+   "rows": [
+    {
+     "date": "2026-12-09",
+     "result": "4780"
+    },
+    {
+     "date": "2026-12-08",
+     "result": "8500"
+    },
+    {
+     "date": "2026-12-07",
+     "result": "9021"
+    },
+    {
+     "date": "2026-12-05",
+     "result": "6096"
+    },
+    {
+     "date": "2026-12-04",
+     "result": "5938"
+    },
+    {
+     "date": "2026-12-03",
+     "result": "5370"
+    },
+    {
+     "date": "2026-12-02",
+     "result": "1714"
+    },
+    {
+     "date": "2026-12-01",
+     "result": "6282"
+    },
+    {
+     "date": "2026-11-30",
+     "result": "1287"
+    },
+    {
+     "date": "2026-11-28",
+     "result": "0109"
+    },
+    {
+     "date": "2026-11-27",
+     "result": "2902"
+    },
+    {
+     "date": "2026-11-26",
+     "result": "2891"
+    },
+    {
+     "date": "2026-11-25",
+     "result": "6953"
+    },
+    {
+     "date": "2026-11-24",
+     "result": "3893"
+    },
+    {
+     "date": "2026-11-23",
+     "result": "3595"
+    },
+    {
+     "date": "2026-11-21",
+     "result": "0838"
+    },
+    {
+     "date": "2026-11-20",
+     "result": "2092"
+    },
+    {
+     "date": "2026-11-19",
+     "result": "3219"
+    },
+    {
+     "date": "2026-11-18",
+     "result": "6616"
+    },
+    {
+     "date": "2026-11-17",
+     "result": "0360"
+    },
+    {
+     "date": "2026-11-16",
+     "result": "7493"
+    },
+    {
+     "date": "2026-11-14",
+     "result": "8639"
+    },
+    {
+     "date": "2026-11-13",
+     "result": "6981"
+    },
+    {
+     "date": "2026-11-12",
+     "result": "7441"
+    },
+    {
+     "date": "2026-11-11",
+     "result": "0505"
+    },
+    {
+     "date": "2026-11-10",
+     "result": "4162"
+    },
+    {
+     "date": "2026-11-09",
+     "result": "1979"
+    },
+    {
+     "date": "2026-11-07",
+     "result": "6631"
+    },
+    {
+     "date": "2026-11-06",
+     "result": "2505"
+    },
+    {
+     "date": "2026-11-05",
+     "result": "2884"
+    },
+    {
+     "date": "2026-11-04",
+     "result": "6232"
+    },
+    {
+     "date": "2026-11-03",
+     "result": "3289"
+    },
+    {
+     "date": "2026-10-31",
+     "result": "3885"
+    },
+    {
+     "date": "2026-10-30",
+     "result": "1366"
+    },
+    {
+     "date": "2026-10-29",
+     "result": "9056"
+    },
+    {
+     "date": "2026-10-28",
+     "result": "1384"
+    },
+    {
+     "date": "2026-10-27",
+     "result": "7970"
+    },
+    {
+     "date": "2026-10-26",
+     "result": "6553"
+    },
+    {
+     "date": "2026-10-24",
+     "result": "4048"
+    },
+    {
+     "date": "2026-10-23",
+     "result": "4170"
+    },
+    {
+     "date": "2026-10-22",
+     "result": "8661"
+    },
+    {
+     "date": "2026-10-21",
+     "result": "3216"
+    },
+    {
+     "date": "2026-10-20",
+     "result": "8233"
+    },
+    {
+     "date": "2026-10-19",
+     "result": "6834"
+    },
+    {
+     "date": "2026-10-17",
+     "result": "6569"
+    },
+    {
+     "date": "2026-10-16",
+     "result": "0974"
+    },
+    {
+     "date": "2026-10-15",
+     "result": "0821"
+    },
+    {
+     "date": "2026-10-14",
+     "result": "5211"
+    },
+    {
+     "date": "2026-10-13",
+     "result": "4892"
+    },
+    {
+     "date": "2026-10-12",
+     "result": "0809"
+    },
+    {
+     "date": "2026-10-10",
+     "result": "6487"
+    },
+    {
+     "date": "2026-10-09",
+     "result": "7179"
+    },
+    {
+     "date": "2026-10-08",
+     "result": "6958"
+    },
+    {
+     "date": "2026-10-07",
+     "result": "2770"
+    },
+    {
+     "date": "2026-10-06",
+     "result": "5610"
+    },
+    {
+     "date": "2026-10-05",
+     "result": "2625"
+    },
+    {
+     "date": "2026-10-03",
+     "result": "2741"
+    },
+    {
+     "date": "2026-10-02",
+     "result": "4017"
+    },
+    {
+     "date": "2026-09-30",
+     "result": "0529"
+    },
+    {
+     "date": "2026-09-29",
+     "result": "1250"
+    },
+    {
+     "date": "2026-09-28",
+     "result": "8226"
+    },
+    {
+     "date": "2026-09-26",
+     "result": "9075"
+    },
+    {
+     "date": "2026-09-25",
+     "result": "3064"
+    },
+    {
+     "date": "2026-09-23",
+     "result": "0701"
+    },
+    {
+     "date": "2026-09-22",
+     "result": "1805"
+    },
+    {
+     "date": "2026-09-21",
+     "result": "9135"
     }
    ]
   }
