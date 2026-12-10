@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-10T03:05:42Z",
+ "updated_at": "2026-12-10T03:25:40Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1372,10 +1372,10 @@
       "3986",
       "3947",
       "1095",
-      null,
-      null,
-      null,
-      null,
+      "8569",
+      "1749",
+      "1089",
+      "1917",
       null,
       null,
       null,
@@ -1937,6 +1937,10 @@
   "BKK0930": {
    "name": "Bangkok 0930",
    "rows": [
+    {
+     "date": "2026-12-10",
+     "result": "9691"
+    },
     {
      "date": "2026-12-09",
      "result": "3365"
@@ -3478,6 +3482,10 @@
   "CALIFORNIA": {
    "name": "California Lottery",
    "rows": [
+    {
+     "date": "2026-12-10",
+     "result": "6032"
+    },
     {
      "date": "2026-12-09",
      "result": "8986"
@@ -5027,6 +5035,10 @@
   "FLORIDAEVE": {
    "name": "Florida Evening",
    "rows": [
+    {
+     "date": "2026-12-10",
+     "result": "4358"
+    },
     {
      "date": "2026-12-09",
      "result": "2437"
@@ -8406,6 +8418,10 @@
   "OREGON09": {
    "name": "Oregon 09",
    "rows": [
+    {
+     "date": "2026-12-10",
+     "result": "9308"
+    },
     {
      "date": "2026-12-09",
      "result": "1430"
