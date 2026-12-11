@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T04:25:39Z",
+ "updated_at": "2026-12-11T04:45:37Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -4178,6 +4178,10 @@
    "name": "Carolina Evening",
    "rows": [
     {
+     "date": "2026-12-11",
+     "result": "1416"
+    },
+    {
      "date": "2026-12-10",
      "result": "8503"
     },
@@ -4490,6 +4494,10 @@
   "CHELSEA11": {
    "name": "Chelsea 11",
    "rows": [
+    {
+     "date": "2026-12-11",
+     "result": "5203"
+    },
     {
      "date": "2026-12-10",
      "result": "2079"
