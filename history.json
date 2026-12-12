@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T10:25:37Z",
+ "updated_at": "2026-12-12T10:45:37Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -11569,6 +11569,10 @@
   "KINGKONGSORE": {
    "name": "Kingkong 4D Sore",
    "rows": [
+    {
+     "date": "2026-12-12",
+     "result": "3096"
+    },
     {
      "date": "2026-12-11",
      "result": "3455"
