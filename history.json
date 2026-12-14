@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T18:25:51Z",
+ "updated_at": "2026-12-14T20:45:43Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -52,6 +52,11 @@
   "HKLOTTO": {
    "name": "HK Lotto",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "5519",
+     "period": "2172"
+    },
     {
      "date": "2026-12-12",
      "result": "2307",
@@ -546,17 +551,16 @@
      "date": "2026-09-05",
      "period": "2072",
      "result": "5561"
-    },
-    {
-     "date": "2026-09-04",
-     "period": "2071",
-     "result": "4566"
     }
    ]
   },
   "SDYPOOL": {
    "name": "Sydney Lotto",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "8164"
+    },
     {
      "date": "2026-12-12",
      "result": "2454"
@@ -883,6 +887,15 @@
    "name": "Singapore Pools",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "6336"
+    },
+    {
+     "date": "2026-12-13",
+     "result": "7787",
+     "draw_no": "5574"
+    },
+    {
      "date": "2026-12-12",
      "result": "5310",
      "draw_no": "5573"
@@ -1005,20 +1018,16 @@
     {
      "date": "2026-10-25",
      "result": "1221"
-    },
-    {
-     "date": "2026-10-24",
-     "result": "3837"
-    },
-    {
-     "date": "2026-10-22",
-     "result": "2718"
     }
    ]
   },
   "CAMBODIA": {
    "name": "Toto Cambodia",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "2796"
+    },
     {
      "date": "2026-12-12",
      "result": "6019"
@@ -1053,14 +1062,36 @@
    "name": "Macau 4D",
    "rows": [
     {
-     "date": "2026-12-13",
+     "date": "2026-12-15",
      "sessions": [
-      "4475",
+      "7444",
       null,
       null,
       null,
       null,
       null
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "sessions": [
+      "3962",
+      "1783",
+      "5695",
+      "9621",
+      "9250",
+      "6956"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "sessions": [
+      "4475",
+      "9062",
+      "6358",
+      "3463",
+      "8072",
+      "7252"
      ]
     },
     {
@@ -1359,34 +1390,70 @@
       "5055",
       "7138"
      ]
-    },
-    {
-     "date": "2026-11-15",
-     "sessions": [
-      "5649",
-      "7699",
-      "9249",
-      "4821",
-      "5446",
-      "0908"
-     ]
-    },
-    {
-     "date": "2026-11-14",
-     "sessions": [
-      "3477",
-      "2099",
-      "3246",
-      "1805",
-      "4368",
-      "4726"
-     ]
     }
    ]
   },
   "HOKIDRAW": {
    "name": "Hokidraw",
    "rows": [
+    {
+     "date": "2026-12-15",
+     "sessions": [
+      "6476",
+      "7519",
+      "6489",
+      "9717",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "sessions": [
+      null,
+      null,
+      null,
+      null,
+      "5530",
+      "6120",
+      "7725",
+      "6213",
+      "0778",
+      "8819",
+      "7009",
+      "1169",
+      "2430",
+      "9190",
+      "8794",
+      "2503",
+      "3238",
+      "3449",
+      "2720",
+      "3356",
+      "4887",
+      "8436",
+      "1013",
+      "6395"
+     ]
+    },
     {
      "date": "2026-12-13",
      "sessions": [
@@ -1741,6 +1808,10 @@
    "name": "Bangkok 0130",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "4275"
+    },
+    {
      "date": "2026-12-12",
      "result": "1726"
     },
@@ -2057,6 +2128,10 @@
   "BKK0930": {
    "name": "Bangkok 0930",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "0285"
+    },
     {
      "date": "2026-12-12",
      "result": "2966"
@@ -2379,6 +2454,10 @@
    "name": "Brunei 02",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "4209"
+    },
+    {
      "date": "2026-12-12",
      "result": "7141"
     },
@@ -2695,6 +2774,10 @@
   "BRU14": {
    "name": "Brunei 14",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "0962"
+    },
     {
      "date": "2026-12-12",
      "result": "1304"
@@ -3021,6 +3104,10 @@
    "name": "Brunei 21",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "7777"
+    },
+    {
      "date": "2026-12-12",
      "result": "4568"
     },
@@ -3329,6 +3416,10 @@
   "BULLSEYE": {
    "name": "Bullseye",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "9184"
+    },
     {
      "date": "2026-12-12",
      "result": "6217"
@@ -3655,6 +3746,10 @@
    "name": "California Lottery",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "9708"
+    },
+    {
      "date": "2026-12-12",
      "result": "1451"
     },
@@ -3976,6 +4071,10 @@
    "name": "Carolina Day",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "1382"
+    },
+    {
      "date": "2026-12-12",
      "result": "4025"
     },
@@ -4292,6 +4391,10 @@
   "CAROLINAEVE": {
    "name": "Carolina Evening",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "2864"
+    },
     {
      "date": "2026-12-12",
      "result": "9267"
@@ -4614,6 +4717,10 @@
    "name": "Chelsea 11",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "5950"
+    },
+    {
      "date": "2026-12-12",
      "result": "3739"
     },
@@ -4934,6 +5041,10 @@
   "CHELSEA15": {
    "name": "Chelsea 15",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "6905"
+    },
     {
      "date": "2026-12-12",
      "result": "0461"
@@ -5260,6 +5371,10 @@
    "name": "Florida Evening",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "3675"
+    },
+    {
      "date": "2026-12-12",
      "result": "7457"
     },
@@ -5581,6 +5696,10 @@
    "name": "Florida Midday",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "0071"
+    },
+    {
      "date": "2026-12-12",
      "result": "1873"
     },
@@ -5897,6 +6016,10 @@
   "HUAHIN0100": {
    "name": "Huahin 0100",
    "rows": [
+    {
+     "date": "2026-12-15",
+     "result": "0100"
+    },
     {
      "date": "2026-12-13",
      "result": "7340"
@@ -6218,6 +6341,10 @@
   "HUAHIN1630": {
    "name": "Huahin 1630",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "2736"
+    },
     {
      "date": "2026-12-12",
      "result": "8289"
@@ -6544,6 +6671,10 @@
    "name": "Kentucky Evening",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "1598"
+    },
+    {
      "date": "2026-12-12",
      "result": "7482"
     },
@@ -6865,6 +6996,10 @@
    "name": "Kentucky Midday",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "5788"
+    },
+    {
      "date": "2026-12-12",
      "result": "4406"
     },
@@ -7182,6 +7317,10 @@
    "name": "Kingkong 4D Malam",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "5875"
+    },
+    {
      "date": "2026-12-12",
      "result": "6693"
     },
@@ -7482,6 +7621,10 @@
   "NEWYORKEVE": {
    "name": "Newyork Evening",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "0172"
+    },
     {
      "date": "2026-12-12",
      "result": "3303"
@@ -7804,6 +7947,10 @@
    "name": "Newyork Midday",
    "rows": [
     {
+     "date": "2026-12-15",
+     "result": "9112"
+    },
+    {
      "date": "2026-12-12",
      "result": "7717"
     },
@@ -8120,6 +8267,10 @@
   "OREGON03": {
    "name": "Oregon 03",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "6328"
+    },
     {
      "date": "2026-12-12",
      "result": "2931"
@@ -8438,6 +8589,10 @@
    "name": "Oregon 06",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "2183"
+    },
+    {
      "date": "2026-12-12",
      "result": "1453"
     },
@@ -8750,6 +8905,10 @@
   "OREGON09": {
    "name": "Oregon 09",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "9888"
+    },
     {
      "date": "2026-12-12",
      "result": "2388"
@@ -9072,6 +9231,10 @@
    "name": "Oregon 12",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "5346"
+    },
+    {
      "date": "2026-12-12",
      "result": "4236"
     },
@@ -9393,6 +9556,10 @@
    "name": "Poipet 12",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "6634"
+    },
+    {
      "date": "2026-12-12",
      "result": "4387"
     },
@@ -9713,6 +9880,10 @@
   "POIPET15": {
    "name": "Poipet 15",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "1291"
+    },
     {
      "date": "2026-12-12",
      "result": "0869"
@@ -10039,6 +10210,10 @@
    "name": "Poipet 22",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "9456"
+    },
+    {
      "date": "2026-12-12",
      "result": "9272"
     },
@@ -10347,6 +10522,10 @@
   "TOTOMALI1530": {
    "name": "Toto Mali 1530",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "3582"
+    },
     {
      "date": "2026-12-12",
      "result": "4060"
@@ -10664,6 +10843,10 @@
   "CHELSEA19": {
    "name": "Chelsea 19",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "4201"
+    },
     {
      "date": "2026-12-12",
      "result": "7025"
@@ -10986,6 +11169,10 @@
    "name": "Chelsea 21",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "0613"
+    },
+    {
      "date": "2026-12-12",
      "result": "0050"
     },
@@ -11307,6 +11494,10 @@
    "name": "Huahin 2100",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "2646"
+    },
+    {
      "date": "2026-12-12",
      "result": "3467"
     },
@@ -11627,6 +11818,10 @@
   "KINGKONGSORE": {
    "name": "Kingkong 4D Sore",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "7453"
+    },
     {
      "date": "2026-12-12",
      "result": "3096"
@@ -11953,6 +12148,10 @@
    "name": "Nevada Lottery",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "8476"
+    },
+    {
      "date": "2026-12-12",
      "result": "3679"
     },
@@ -12274,6 +12473,10 @@
    "name": "Poipet 19",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "0861"
+    },
+    {
      "date": "2026-12-12",
      "result": "7849"
     },
@@ -12591,6 +12794,10 @@
    "name": "Toto Mali 2030",
    "rows": [
     {
+     "date": "2026-12-14",
+     "result": "7164"
+    },
+    {
      "date": "2026-12-12",
      "result": "0875"
     },
@@ -12887,6 +13094,10 @@
   "TOTOMALI2330": {
    "name": "Toto Mali 2330",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "8738"
+    },
     {
      "date": "2026-12-12",
      "result": "9574"
@@ -13185,6 +13396,10 @@
    "name": "Magnum 4d",
    "rows": [
     {
+     "date": "2026-12-13",
+     "result": "4508"
+    },
+    {
      "date": "2026-12-12",
      "result": "1345"
     },
@@ -13329,6 +13544,10 @@
   "PCSO": {
    "name": "pcso",
    "rows": [
+    {
+     "date": "2026-12-14",
+     "result": "7092"
+    },
     {
      "date": "2026-12-12",
      "result": "9026"
