@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T13:05:40Z",
+ "updated_at": "2026-12-16T13:25:40Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1436,7 +1436,7 @@
       "0466",
       "7246",
       "6678",
-      null,
+      "0360",
       null,
       null,
       null
@@ -12730,6 +12730,10 @@
   "POIPET19": {
    "name": "Poipet 19",
    "rows": [
+    {
+     "date": "2026-12-16",
+     "result": "2839"
+    },
     {
      "date": "2026-12-15",
      "result": "4610"
