@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:25:40Z",
+ "updated_at": "2026-12-16T16:45:43Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -52,6 +52,11 @@
   "HKLOTTO": {
    "name": "HK Lotto",
    "rows": [
+    {
+     "date": "2026-12-16",
+     "result": "4309",
+     "period": "2174"
+    },
     {
      "date": "2026-12-15",
      "result": "1270",
@@ -546,11 +551,6 @@
      "date": "2026-09-08",
      "period": "2075",
      "result": "0935"
-    },
-    {
-     "date": "2026-09-07",
-     "period": "2074",
-     "result": "3007"
     }
    ]
   },
@@ -13388,6 +13388,10 @@
   "TOTOMALI2330": {
    "name": "Toto Mali 2330",
    "rows": [
+    {
+     "date": "2026-12-16",
+     "result": "8128"
+    },
     {
      "date": "2026-12-15",
      "result": "3241"
