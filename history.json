@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T14:25:42Z",
+ "updated_at": "2026-12-16T14:45:43Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -11407,6 +11407,10 @@
    "name": "Chelsea 21",
    "rows": [
     {
+     "date": "2026-12-16",
+     "result": "9343"
+    },
+    {
      "date": "2026-12-15",
      "result": "6524"
     },
@@ -12405,6 +12409,10 @@
   "NEVADA": {
    "name": "Nevada Lottery",
    "rows": [
+    {
+     "date": "2026-12-16",
+     "result": "0509"
+    },
     {
      "date": "2026-12-15",
      "result": "3503"
