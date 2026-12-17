@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T03:25:41Z",
+ "updated_at": "2026-12-17T03:45:43Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -7852,6 +7852,10 @@
   "NEWYORKEVE": {
    "name": "Newyork Evening",
    "rows": [
+    {
+     "date": "2026-12-17",
+     "result": "0938"
+    },
     {
      "date": "2026-12-16",
      "result": "8017"
