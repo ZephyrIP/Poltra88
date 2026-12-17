@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T12:26:28Z",
+ "updated_at": "2026-12-17T13:01:57Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -11218,6 +11218,10 @@
   "CHELSEA19": {
    "name": "Chelsea 19",
    "rows": [
+    {
+     "date": "2026-12-17",
+     "result": "7022"
+    },
     {
      "date": "2026-12-16",
      "result": "7368"
