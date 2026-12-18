@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T17:05:41Z",
+ "updated_at": "2026-12-18T17:25:42Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1095,6 +1095,17 @@
    "name": "Macau 4D",
    "rows": [
     {
+     "date": "2026-12-19",
+     "sessions": [
+      "7394",
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
      "date": "2026-12-18",
      "sessions": [
       "8057",
@@ -1412,23 +1423,41 @@
       "6813",
       "8574"
      ]
-    },
-    {
-     "date": "2026-11-19",
-     "sessions": [
-      "7554",
-      "1870",
-      "4293",
-      "1115",
-      "1198",
-      "9923"
-     ]
     }
    ]
   },
   "HOKIDRAW": {
    "name": "Hokidraw",
    "rows": [
+    {
+     "date": "2026-12-19",
+     "sessions": [
+      "8144",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
     {
      "date": "2026-12-18",
      "sessions": [
@@ -7684,6 +7713,10 @@
   "KINGKONGMALAM": {
    "name": "Kingkong 4D Malam",
    "rows": [
+    {
+     "date": "2026-12-18",
+     "result": "8749"
+    },
     {
      "date": "2026-12-17",
      "result": "6967"
