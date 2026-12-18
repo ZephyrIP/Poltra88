@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T04:05:45Z",
+ "updated_at": "2026-12-18T04:25:39Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1038,6 +1038,10 @@
    "name": "Toto Cambodia",
    "rows": [
     {
+     "date": "2026-12-18",
+     "result": "0802"
+    },
+    {
      "date": "2026-12-17",
      "result": "3916"
     },
@@ -1435,7 +1439,7 @@
       "5749",
       "0658",
       "0892",
-      null,
+      "3643",
       null,
       null,
       null,
@@ -6974,6 +6978,10 @@
   "KENTUCKYEVE": {
    "name": "Kentucky Evening",
    "rows": [
+    {
+     "date": "2026-12-18",
+     "result": "7360"
+    },
     {
      "date": "2026-12-17",
      "result": "6642"
