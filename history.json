@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T08:25:41Z",
+ "updated_at": "2026-12-18T08:45:44Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -5306,6 +5306,10 @@
    "name": "Chelsea 15",
    "rows": [
     {
+     "date": "2026-12-18",
+     "result": "7172"
+    },
+    {
      "date": "2026-12-17",
      "result": "0984"
     },
@@ -10353,6 +10357,10 @@
    "name": "Poipet 15",
    "rows": [
     {
+     "date": "2026-12-18",
+     "result": "6020"
+    },
+    {
      "date": "2026-12-17",
      "result": "1881"
     },
@@ -11018,6 +11026,10 @@
   "TOTOMALI1530": {
    "name": "Toto Mali 1530",
    "rows": [
+    {
+     "date": "2026-12-18",
+     "result": "7458"
+    },
     {
      "date": "2026-12-17",
      "result": "7808"
