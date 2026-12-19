@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T15:05:41Z",
+ "updated_at": "2026-12-19T15:25:41Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1109,7 +1109,7 @@
       "4083",
       "7932",
       "3010",
-      null,
+      "1055",
       null
      ]
     },
@@ -1462,7 +1462,7 @@
       "2164",
       "8148",
       "4270",
-      null,
+      "5051",
       null
      ]
     },
@@ -3332,6 +3332,10 @@
   "BRU21": {
    "name": "Brunei 21",
    "rows": [
+    {
+     "date": "2026-12-19",
+     "result": "6076"
+    },
     {
      "date": "2026-12-18",
      "result": "9988"
