@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T09:25:41Z",
+ "updated_at": "2026-12-22T09:45:39Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -7034,6 +7034,10 @@
   "HUAHIN1630": {
    "name": "Huahin 1630",
    "rows": [
+    {
+     "date": "2026-12-22",
+     "result": "4432"
+    },
     {
      "date": "2026-12-21",
      "result": "1541"
