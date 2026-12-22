@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:05:43Z",
+ "updated_at": "2026-12-22T12:25:40Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1133,7 +1133,7 @@
       "7041",
       "9706",
       "0179",
-      null,
+      "1770",
       null,
       null
      ]
@@ -1484,7 +1484,7 @@
       "2763",
       "2283",
       "6979",
-      null,
+      "8426",
       null,
       null,
       null,
