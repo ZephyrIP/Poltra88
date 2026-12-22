@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T21:05:42Z",
+ "updated_at": "2026-12-22T21:25:42Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1469,7 +1469,7 @@
       "9315",
       "6731",
       "7705",
-      null,
+      "0297",
       null,
       null,
       null,
@@ -9205,6 +9205,10 @@
   "OREGON03": {
    "name": "Oregon 03",
    "rows": [
+    {
+     "date": "2026-12-23",
+     "result": "0829"
+    },
     {
      "date": "2026-12-22",
      "result": "2180"
