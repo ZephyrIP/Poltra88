@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T19:05:39Z",
+ "updated_at": "2026-12-22T19:25:40Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1467,7 +1467,7 @@
      "sessions": [
       "6960",
       "9315",
-      null,
+      "6731",
       null,
       null,
       null,
@@ -2105,6 +2105,10 @@
   "BKK0130": {
    "name": "Bangkok 0130",
    "rows": [
+    {
+     "date": "2026-12-23",
+     "result": "7031"
+    },
     {
      "date": "2026-12-22",
      "result": "1898"
