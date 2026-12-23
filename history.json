@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T18:25:40Z",
+ "updated_at": "2026-12-23T18:45:40Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -6452,6 +6452,10 @@
    "name": "Florida Midday",
    "rows": [
     {
+     "date": "2026-12-24",
+     "result": "0229"
+    },
+    {
      "date": "2026-12-23",
      "result": "9982"
     },
@@ -7891,6 +7895,10 @@
   "KENTUCKYMID": {
    "name": "Kentucky Midday",
    "rows": [
+    {
+     "date": "2026-12-24",
+     "result": "7417"
+    },
     {
      "date": "2026-12-23",
      "result": "7872"
