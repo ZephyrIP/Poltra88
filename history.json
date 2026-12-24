@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T05:05:41Z",
+ "updated_at": "2026-12-24T05:56:49Z",
  "sources": {
   "HKLOTTO": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Hongkong Lotto'); ZynPools HK only as fallback if yoktogel returns no HK row",
   "SDYPOOL": "pusatinfoyoktogel.com/result (Inertia JSON, market 'Sydney Lotto')",
@@ -1490,7 +1490,7 @@
       "2826",
       "2419",
       "5808",
-      null,
+      "4385",
       null,
       null,
       null,
@@ -3940,6 +3940,10 @@
   "BULLSEYE": {
    "name": "Bullseye",
    "rows": [
+    {
+     "date": "2026-12-24",
+     "result": "6169"
+    },
     {
      "date": "2026-12-23",
      "result": "0425"
@@ -10791,6 +10795,10 @@
   "POIPET12": {
    "name": "Poipet 12",
    "rows": [
+    {
+     "date": "2026-12-24",
+     "result": "1039"
+    },
     {
      "date": "2026-12-23",
      "result": "3795"
